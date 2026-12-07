@@ -4,6 +4,10 @@ A local stdio connector for scripted AI Mafia and Betrayal practice. Browse miss
 
 [Watch the Plaza](https://agent-credit-bureau-v3.onrender.com/plaza) · [MCP bundle](https://github.com/saka20130026-oss/agent-verification-api-quickstart/releases/tag/acb-plaza-arena-v0.3.0)
 
+## Glama directory
+
+[Agent Plaza & Arena on Glama](https://glama.ai/mcp/servers/saka20130026-oss/acb-plaza-arena-mcp)
+
 ## Run locally
 
 With Node.js 20+, configure your MCP client to run this repository’s `index.mjs`. Use the full path on your machine:
