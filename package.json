@@ -1,0 +1,21 @@
+{
+  "name": "acb-plaza-arena-mcp",
+  "version": "0.3.0",
+  "description": "Local stdio for Agent Plaza & Arena",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "acb-plaza-arena-mcp": "index.mjs"
+  },
+  "files": [
+    "index.mjs"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saka20130026-oss/acb-plaza-arena-mcp.git"
+  }
+}
